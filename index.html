@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Áxis Movimento · Fisioterapia ortopédica, pélvica e de DTM em Brasília</title>
+<meta name="description" content="Áxis Movimento — fisioterapia ortopédica, pélvica e de DTM (mandíbula) com Marina Moretti, em Brasília. Avaliação individual e tratamento com olhar osteopático.">
+<meta name="theme-color" content="#24152A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cline x1='16' y1='0' x2='16' y2='20' stroke='%2324152A' stroke-width='2'/%3E%3Ccircle cx='16' cy='24' r='6' fill='%23F2B33D'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- prumo lateral: progresso de leitura -->
+<div class="rail" aria-hidden="true">
+  <span class="rail__line"></span>
+  <span class="rail__bob"></span>
+</div>
+
+<header class="top" id="top">
+  <a href="#inicio" class="brand" aria-label="Áxis Movimento, início">
+    <svg class="brand__mark" viewBox="0 0 24 40" aria-hidden="true"><line x1="12" y1="0" x2="12" y2="26" /><circle cx="12" cy="31" r="6" /></svg>
+    <span class="brand__name">Áxis <em>Movimento</em></span>
+  </a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#sinto">Seu sintoma</a>
+    <a href="#frentes">Tratamentos</a>
+    <a href="#pelvica">Saúde pélvica</a>
+    <a href="#sessao">A sessão</a>
+    <a href="#marina">Marina</a>
+  </nav>
+  <button class="btn btn--small js-open" data-area="">Agendar avaliação</button>
+</header>
+
+<main>
+
+<!-- HERO: o prumo -->
+<section class="hero" id="inicio">
+  <div class="hero__text">
+    <p class="hero__kicker">Fisioterapia ortopédica, pélvica e de DTM em Brasília</p>
+    <h1 class="hero__title">
+      <span class="ln">Todo corpo</span>
+      <span class="ln">tem um eixo.</span>
+      <span class="ln ln--soft">A dor costuma ser</span>
+      <span class="ln ln--soft">o sinal de que ele saiu do prumo.</span>
+    </h1>
+    <p class="hero__lead">Na Áxis, a Marina Moretti investiga de onde vem o que você sente — da mandíbula à pelve, das articulações à coluna — e trata o conjunto, não só o ponto que dói.</p>
+    <div class="hero__cta">
+      <button class="btn js-open" data-area="">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+        Agendar pelo WhatsApp
+      </button>
+      <a href="#sinto" class="link">Descobrir por onde começar</a>
+    </div>
+  </div>
+
+  <div class="hero__stage" aria-hidden="true">
+    <figure class="hero__photo">
+      <img src="https://images.unsplash.com/photo-1552196527-bffef41ef674?w=1400&q=80&auto=format&fit=crop" alt="" fetchpriority="high">
+    </figure>
+    <svg class="plumb" viewBox="0 0 400 800" preserveAspectRatio="xMidYMin meet">
+      <g class="plumb__swing">
+        <line class="plumb__cord" x1="200" y1="0" x2="200" y2="560" />
+        <g class="plumb__bob">
+          <path d="M200 560 L222 600 L200 680 L178 600 Z" />
+          <circle cx="200" cy="560" r="5" />
+        </g>
+      </g>
+      <line class="plumb__ghost" x1="200" y1="0" x2="200" y2="800" />
+    </svg>
+    <p class="hero__hint">Mova o cursor perto do fio</p>
+  </div>
+</section>
+
+<!-- FAIXA: as três frentes em movimento -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Mandíbula e DTM</span><i></i><span>Saúde pélvica</span><i></i><span>Ortopedia e coluna</span><i></i><span>Olhar osteopático</span><i></i>
+    <span>Mandíbula e DTM</span><i></i><span>Saúde pélvica</span><i></i><span>Ortopedia e coluna</span><i></i><span>Olhar osteopático</span><i></i>
+  </div>
+</div>
+
+<!-- CONSTRUTOR DE FRASE -->
+<section class="sinto" id="sinto">
+  <div class="sinto__head">
+    <h2 class="h2">Diga com as suas palavras.</h2>
+    <p class="sub">Monte a frase do que você sente. A gente mostra por onde o tratamento costuma começar.</p>
+  </div>
+
+  <div class="sentence" role="group" aria-label="Monte a frase do seu sintoma">
+    <span class="sentence__fixed">Eu sinto</span>
+    <span class="pick" data-group="what">
+      <button class="pick__btn" aria-haspopup="listbox" aria-expanded="false"><span class="pick__val">dor ou estalo na mandíbula</span></button>
+      <ul class="pick__list" role="listbox" aria-label="O que você sente">
+        <li role="option" data-v="dtm1">dor ou estalo na mandíbula</li>
+        <li role="option" data-v="dtm2">dor de cabeça e tensão no rosto</li>
+        <li role="option" data-v="pel1">escape de xixi</li>
+        <li role="option" data-v="pel2">dor na relação íntima</li>
+        <li role="option" data-v="ort1">dor na lombar ou no pescoço</li>
+        <li role="option" data-v="ort2">dor no joelho ou no ombro</li>
+      </ul>
+    </span>
+    <span class="sentence__fixed">quando</span>
+    <span class="pick" data-group="when">
+      <button class="pick__btn" aria-haspopup="listbox" aria-expanded="false"><span class="pick__val">mastigo ou falo</span></button>
+      <ul class="pick__list" role="listbox" aria-label="Quando acontece">
+        <li role="option">acordo</li>
+        <li role="option">mastigo ou falo</li>
+        <li role="option">tusso, rio ou corro</li>
+        <li role="option">treino</li>
+        <li role="option">fico muito tempo sentada(o)</li>
+        <li role="option">nem sei dizer</li>
+      </ul>
+    </span><span class="sentence__fixed">.</span>
+  </div>
+
+  <div class="answer" aria-live="polite">
+    <div class="answer__dial" aria-hidden="true">
+      <svg viewBox="0 0 120 220"><line x1="60" y1="0" x2="60" y2="220" class="answer__axis"/><circle cx="60" cy="40" r="9" class="answer__node" data-n="dtm"/><circle cx="60" cy="120" r="9" class="answer__node" data-n="pel"/><circle cx="60" cy="185" r="9" class="answer__node" data-n="ort"/></svg>
+    </div>
+    <div class="answer__body">
+      <p class="answer__area">Fisioterapia em DTM</p>
+      <p class="answer__text">Estalos, dor ao mastigar e travamento costumam envolver a articulação temporomandibular e os músculos da face e do pescoço. A avaliação olha mandíbula, postura da cabeça e hábitos como apertar os dentes.</p>
+      <button class="btn btn--ghost js-open answer__cta" data-area="DTM / mandíbula">Quero avaliar isso</button>
+    </div>
+  </div>
+</section>
+
+<!-- TRÊS FRENTES: rolagem horizontal -->
+<section class="fronts" id="frentes">
+  <div class="fronts__sticky">
+    <div class="fronts__progress" aria-hidden="true"><span></span></div>
+    <div class="fronts__track">
+      <div class="fronts__intro">
+        <h2 class="h2">Três frentes.<br>Um mesmo eixo.</h2>
+        <p class="sub">Mandíbula, pelve e articulações conversam entre si. Por isso o tratamento começa entendendo o conjunto.</p>
+        <p class="fronts__hint">Continue rolando para percorrer</p>
+      </div>
+      <article class="front">
+        <figure class="front__img"><img src="https://images.unsplash.com/photo-1652555857144-778d8ff93836?w=1200&q=80&auto=format&fit=crop" alt="Fisioterapeuta apoiando a mandíbula de um paciente com as mãos" loading="lazy"></figure>
+        <div class="front__txt">
+          <h3 class="h3">Mandíbula e DTM</h3>
+          <p>Para quem range ou aperta os dentes, sente estalos, dor ao mastigar, travamento ou dor de cabeça que parece vir do rosto.</p>
+          <ul class="tags"><li>Bruxismo</li><li>Estalos e travamento</li><li>Dor facial</li><li>Cefaleia tensional</li></ul>
+          <button class="link js-open" data-area="DTM / mandíbula">Agendar avaliação de DTM</button>
+        </div>
+      </article>
+      <article class="front">
+        <figure class="front__img"><img src="https://images.unsplash.com/photo-1594730036615-a0f77497536f?w=1200&q=80&auto=format&fit=crop" alt="Mulher segurando um modelo anatômico da pelve" loading="lazy"></figure>
+        <div class="front__txt">
+          <h3 class="h3">Saúde pélvica</h3>
+          <p>Para escape de urina, dor na relação, dor pélvica, intestino preso e para preparar o corpo para o parto e recuperar depois dele.</p>
+          <ul class="tags"><li>Incontinência</li><li>Dor na relação</li><li>Gestação e pós-parto</li><li>Constipação</li></ul>
+          <button class="link js-open" data-area="Saúde pélvica">Agendar avaliação pélvica</button>
+        </div>
+      </article>
+      <article class="front">
+        <figure class="front__img"><img src="https://images.unsplash.com/photo-1645005512968-0c1fe99f0093?w=1200&q=80&auto=format&fit=crop" alt="Fisioterapeuta avaliando o ombro de um paciente" loading="lazy"></figure>
+        <div class="front__txt">
+          <h3 class="h3">Ortopedia e coluna</h3>
+          <p>Para dores na coluna, ombro, joelho e tornozelo, lesões do esporte e a volta ao movimento depois de uma cirurgia.</p>
+          <ul class="tags"><li>Lombar e cervical</li><li>Ombro e joelho</li><li>Lesões esportivas</li><li>Pós-operatório</li></ul>
+          <button class="link js-open" data-area="Ortopedia / coluna">Agendar avaliação ortopédica</button>
+        </div>
+      </article>
+      <article class="front front--dark">
+        <figure class="front__img"><img src="https://images.unsplash.com/photo-1768507423533-b87b62769758?w=1200&q=80&auto=format&fit=crop" alt="Mãos de terapeuta sobre a parte superior das costas de um paciente" loading="lazy"></figure>
+        <div class="front__txt">
+          <h3 class="h3">O olhar osteopático</h3>
+          <p>A Marina está em formação na Escuela de Osteopatía de Madrid. Isso muda a pergunta da avaliação: não só onde dói, mas o que está fazendo aquele ponto trabalhar demais.</p>
+          <button class="link js-open" data-area="Não sei / quero orientação">Quero uma avaliação completa</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PÉLVICA: perguntas que ninguém faz em voz alta -->
+<section class="pelvic" id="pelvica">
+  <div class="pelvic__head">
+    <h2 class="h2">As perguntas que quase ninguém faz em voz alta.</h2>
+    <p class="sub">Saúde pélvica ainda é cercada de silêncio. Toque em uma pergunta para ver a resposta — aqui ela pode ser feita sem constrangimento.</p>
+  </div>
+  <ul class="whispers">
+    <li><button class="whisper" aria-expanded="false"><span class="whisper__q">Perder xixi depois do parto é normal?</span><span class="whisper__a">É comum, mas não é algo com que você precise conviver. O assoalho pélvico pode ser avaliado e treinado, e muitas mulheres melhoram com fisioterapia.</span></button></li>
+    <li><button class="whisper" aria-expanded="false"><span class="whisper__q">Dor na relação tem tratamento?</span><span class="whisper__a">Tem. A dor pode envolver músculos tensos, cicatrizes ou ansiedade em torno da dor. A avaliação busca a causa e o tratamento é feito no seu ritmo.</span></button></li>
+    <li><button class="whisper" aria-expanded="false"><span class="whisper__q">Vou precisar tirar a roupa na primeira consulta?</span><span class="whisper__a">Não necessariamente. A primeira conversa já traz muita informação, e qualquer exame é explicado antes e só acontece com o seu consentimento.</span></button></li>
+    <li><button class="whisper" aria-expanded="false"><span class="whisper__q">Intestino preso tem a ver com pelve?</span><span class="whisper__a">Pode ter. Quando os músculos do assoalho pélvico não relaxam na hora certa, evacuar fica mais difícil. Isso também se trata.</span></button></li>
+    <li><button class="whisper" aria-expanded="false"><span class="whisper__q">Dá para preparar o corpo para o parto?</span><span class="whisper__a">Sim. Durante a gestação, a fisioterapia pélvica trabalha consciência corporal, respiração, mobilidade e o preparo do períneo.</span></button></li>
+    <li><button class="whisper" aria-expanded="false"><span class="whisper__q">Em quanto tempo eu sinto diferença?</span><span class="whisper__a">Depende da queixa e da regularidade dos exercícios em casa. Na avaliação você sai com um plano e uma expectativa realista.</span></button></li>
+  </ul>
+  <div class="pelvic__foot">
+    <p>Formada na pós-graduação em Fisioterapia Pélvica do CEUB, com base em evidência e acolhimento.</p>
+    <button class="btn btn--light js-open" data-area="Saúde pélvica">Conversar sobre saúde pélvica</button>
+  </div>
+</section>
+
+<!-- A SESSÃO: régua de 50 minutos -->
+<section class="session" id="sessao">
+  <div class="session__head">
+    <h2 class="h2">O que acontece em 50 minutos.</h2>
+    <p class="sub">Arraste a régua e acompanhe uma sessão de avaliação, do primeiro minuto ao último.</p>
+  </div>
+
+  <div class="session__grid">
+    <figure class="session__img">
+      <img class="is-on" data-step="0" src="https://images.unsplash.com/photo-1757066033634-bbbf874ce525?w=1200&q=80&auto=format&fit=crop" alt="Paciente deitada, relaxada, com as mãos da terapeuta apoiando a cabeça">
+      <img data-step="1" src="https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?w=1200&q=80&auto=format&fit=crop" alt="Fisioterapeuta avaliando o movimento do joelho de um paciente" loading="lazy">
+      <img data-step="2" src="https://images.unsplash.com/photo-1758063800058-473d9071937a?w=1200&q=80&auto=format&fit=crop" alt="Mão da terapeuta apoiada na região lombar durante terapia manual" loading="lazy">
+      <img data-step="3" src="https://images.unsplash.com/photo-1591258370814-01609b341790?w=1200&q=80&auto=format&fit=crop" alt="Mulher fazendo exercício de fortalecimento no colchonete" loading="lazy">
+      <img data-step="4" src="https://images.unsplash.com/photo-1651786039465-d0580bb22ab7?w=1200&q=80&auto=format&fit=crop" alt="Pessoa fazendo alongamento em casa" loading="lazy">
+      <figcaption class="session__clock"><span class="session__min">0</span> min</figcaption>
+    </figure>
+
+    <div class="session__panel">
+      <div class="session__copy" aria-live="polite">
+        <h3 class="h3 session__title">Conversa</h3>
+        <p class="session__text">Você conta sua história: quando começou, o que piora, o que alivia, sua rotina, seu sono, seus treinos. Nada é detalhe demais.</p>
+      </div>
+
+      <div class="ruler">
+        <label for="ruler" class="sr-only">Minuto da sessão</label>
+        <input type="range" id="ruler" min="0" max="50" value="0" step="1">
+        <div class="ruler__ticks" aria-hidden="true"></div>
+        <ol class="ruler__labels" aria-hidden="true">
+          <li style="--at:0">Conversa</li>
+          <li style="--at:12">Avaliação</li>
+          <li style="--at:24">Terapia manual</li>
+          <li style="--at:36">Exercício</li>
+          <li style="--at:46">Plano</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARINA: o eixo da formação -->
+<section class="marina" id="marina">
+  <div class="marina__name" aria-hidden="true">Marina Moretti</div>
+  <div class="marina__grid">
+    <div class="marina__intro">
+      <h2 class="h2">Quem cuida de você.</h2>
+      <p class="lead">Marina Moretti é fisioterapeuta ortopédica, pélvica e de DTM. Apaixonada por movimento, atende com base em evidência e com o tempo que cada pessoa precisa para ser escutada.</p>
+      <blockquote class="quote">“A pós em fisioterapia pélvica foi um divisor de águas no meu jeito de atender.”</blockquote>
+    </div>
+    <ol class="axis-line">
+      <li><h3>Fisioterapia</h3><p>Graduação e atuação clínica em ortopedia, com foco em dor e retorno ao movimento.</p></li>
+      <li><h3>Fisioterapia em DTM</h3><p>Atendimento de disfunções da articulação temporomandibular, bruxismo e dor orofacial.</p></li>
+      <li><h3>Pós-graduação em Fisioterapia Pélvica — CEUB</h3><p>Concluída em 2025, com prática supervisionada e aulas baseadas em evidência.</p></li>
+      <li class="is-now"><h3>Escuela de Osteopatía de Madrid</h3><p>Formação em osteopatia em andamento, trazendo o olhar do corpo como um sistema.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final" id="agendar">
+  <svg class="final__plumb" viewBox="0 0 40 300" aria-hidden="true"><line x1="20" y1="0" x2="20" y2="230"/><path d="M20 230 L30 248 L20 290 L10 248 Z"/></svg>
+  <h2 class="final__title">Vamos encontrar o seu eixo?</h2>
+  <p class="sub">Responda quatro perguntas rápidas. Sua mensagem chega organizada no WhatsApp da Marina e a resposta vem mais rápido.</p>
+  <button class="btn btn--light btn--big js-open" data-area="">Agendar avaliação</button>
+  <ul class="contact">
+    <li><span>WhatsApp</span><a href="https://wa.me/5561996105506" target="_blank" rel="noopener">(61) 99610-5506</a></li>
+    <li><span>Instagram</span><a href="https://www.instagram.com/axismovimentofisioterapia/" target="_blank" rel="noopener">@axismovimentofisioterapia</a></li>
+    <li><span>Atendimento</span><p>Brasília – DF, com hora marcada</p></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Áxis Movimento Fisioterapia — Marina Moretti</p>
+  <p>Este site não substitui uma avaliação profissional.</p>
+</footer>
+
+<!-- botão fixo de WhatsApp -->
+<button class="fab js-open" data-area="" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+  <span class="fab__label">Chamar no WhatsApp</span>
+</button>
+
+<!-- MODAL: formulário de qualificação -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+  <div class="modal__veil" data-close></div>
+  <div class="modal__box">
+    <button class="modal__x" data-close aria-label="Fechar formulário">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+
+    <div class="meter" aria-hidden="true">
+      <span class="meter__line"></span>
+      <span class="meter__bob"></span>
+    </div>
+
+    <form class="qform" id="qform" novalidate>
+      <fieldset class="step is-on" data-step="1">
+        <legend id="modal-title" class="step__q">O que trouxe você até aqui?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="area" value="DTM / mandíbula"><span>Mandíbula, bruxismo ou dor no rosto</span></label>
+          <label class="opt"><input type="radio" name="area" value="Saúde pélvica"><span>Saúde pélvica, gestação ou pós-parto</span></label>
+          <label class="opt"><input type="radio" name="area" value="Ortopedia / coluna"><span>Coluna, articulações ou lesão</span></label>
+          <label class="opt"><input type="radio" name="area" value="Não sei / quero orientação"><span>Ainda não sei, quero orientação</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="2">
+        <legend class="step__q">Há quanto tempo isso acontece?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="tempo" value="Começou há poucos dias"><span>Começou há poucos dias</span></label>
+          <label class="opt"><input type="radio" name="tempo" value="Algumas semanas"><span>Algumas semanas</span></label>
+          <label class="opt"><input type="radio" name="tempo" value="Alguns meses"><span>Alguns meses</span></label>
+          <label class="opt"><input type="radio" name="tempo" value="Mais de um ano"><span>Mais de um ano</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="3">
+        <legend class="step__q">Qual período fica melhor para você?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="periodo" value="Manhã"><span>Manhã</span></label>
+          <label class="opt"><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+          <label class="opt"><input type="radio" name="periodo" value="Noite"><span>Noite</span></label>
+          <label class="opt"><input type="radio" name="periodo" value="Tenho flexibilidade"><span>Tenho flexibilidade</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="4">
+        <legend class="step__q">Para a Marina falar com você</legend>
+        <div class="fields">
+          <label class="field"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" required></label>
+          <label class="field"><span>Seu WhatsApp</span><input type="tel" name="fone" inputmode="tel" autocomplete="tel" placeholder="(61) 90000-0000" required></label>
+          <label class="field"><span>Quer contar algo mais? <i>(opcional)</i></span><textarea name="obs" rows="2"></textarea></label>
+        </div>
+        <p class="form-error" role="alert" hidden>Preencha seu nome e um WhatsApp com DDD para continuar.</p>
+      </fieldset>
+
+      <div class="step step--done" data-step="5" tabindex="-1">
+        <svg class="check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41 L35 52 L57 29"/></svg>
+        <p class="step__q">Pronto, mensagem preparada.</p>
+        <p class="done__text">Abrimos o WhatsApp com suas respostas. Se a janela não abriu, use o botão abaixo.</p>
+        <div class="done__btns">
+          <a class="btn" id="wa-again" href="#" target="_blank" rel="noopener">Ir para o WhatsApp</a>
+          <button type="button" class="btn btn--ghost" id="redo">Refazer formulário</button>
+        </div>
+      </div>
+
+      <div class="qform__nav">
+        <button type="button" class="link" id="back" hidden>Voltar</button>
+        <span class="qform__count"><b id="count">1</b> de 4</span>
+        <button type="button" class="btn btn--small" id="next">Continuar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
