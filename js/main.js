@@ -21,53 +21,66 @@
     rail.classList.toggle('is-dark', dark);
   }
 
-  /* ---------- HERO: pêndulo de prumo ---------- */
+  /* ---------- HERO: pêndulo de prumo ----------
+     O prumo é atraído pelo cursor (ou pelo dedo) enquanto ele está na Hero,
+     balança com física de mola e volta ao eixo quando a pessoa sai.
+     A foto acompanha o balanço em sentido oposto (paralaxe). */
+  const hero = $('.hero');
   const plumb = $('.plumb');
   const swing = $('.plumb__swing');
+  const heroImg = $('.hero__photo img');
   const hint = $('.hero__hint');
-  if (hint && matchMedia('(hover: none)').matches) hint.textContent = 'Toque e arraste perto do fio';
+  const touchOnly = matchMedia('(hover: none)').matches;
+  if (hint && touchOnly) hint.textContent = 'Toque e arraste para mover o prumo';
 
-  let ang = 0, vel = 0;                       // radianos
-  let lastPX = null, lastPY = null;
-  const K = 0.0028, DAMP = 0.012, CORD = 560 / 800, BOB = 680 / 800;
+  const MAX = 0.42;                 // inclinação máxima (~24°)
+  const K = 0.012, DAMP = 0.075;    // mola e amortecimento
+  const BOB = 680 / 800;
+  let ang = 0, vel = 0, target = 0;
+  let active = false, lastMove = 0, lastPX = null;
 
   function pivot() {
     const r = plumb.getBoundingClientRect();
     return { x: r.left + r.width / 2, y: r.top, h: r.height };
   }
-  function push(px, py, dx) {
+  function aim(x, y) {
     const p = pivot();
-    const len = p.h * BOB;
-    const dy = py - p.y;
-    if (dy < 0 || dy > len + 30) return;
-    const cordX = p.x + Math.sin(ang) * dy;
-    if (Math.abs(px - cordX) < 46 + dy * 0.04) {
-      vel += (dx / Math.max(dy, 80)) * 0.22;
-      vel = Math.max(-0.09, Math.min(0.09, vel));
+    const len = Math.max(p.h * BOB, 1);
+    // ângulo que aponta o prumo na direção do cursor
+    const dx = x - p.x, dy = Math.max(y - p.y, len * 0.6);
+    target = Math.max(-MAX, Math.min(MAX, -Math.atan2(dx, dy) * 0.85));
+    // empurrão extra quando o cursor cruza o fio
+    if (lastPX !== null) {
+      const cordX = p.x + Math.sin(-ang) * (y - p.y);
+      if (y > p.y && y < p.y + len + 40 && Math.abs(x - cordX) < 40) vel += -(x - lastPX) * 0.0016;
     }
+    lastPX = x; active = true; lastMove = performance.now();
   }
-  function pointer(e) {
-    const x = e.clientX, y = e.clientY;
-    if (lastPX !== null) push(x, y, x - lastPX);
-    lastPX = x; lastPY = y;
-  }
-  addEventListener('pointermove', pointer, { passive: true });
-  addEventListener('touchmove', e => { const t = e.touches[0]; pointer({ clientX: t.clientX, clientY: t.clientY }); }, { passive: true });
-  addEventListener('touchend', () => { lastPX = null; }, { passive: true });
+  hero.addEventListener('pointermove', e => aim(e.clientX, e.clientY), { passive: true });
+  hero.addEventListener('pointerleave', () => { active = false; target = 0; lastPX = null; });
+  hero.addEventListener('touchmove', e => { const t = e.touches[0]; aim(t.clientX, t.clientY); }, { passive: true });
+  hero.addEventListener('touchend', () => { active = false; target = 0; lastPX = null; }, { passive: true });
 
-  let lastScroll = scrollY;
-  function tick() {
-    // impulso da rolagem
-    const ds = scrollY - lastScroll; lastScroll = scrollY;
-    if (Math.abs(ds) > 0 && scrollY < innerHeight) vel += ds * 0.00012;
-    vel += -K * ang - DAMP * vel;
-    ang += vel;
-    if (Math.abs(ang) < 0.0004 && Math.abs(vel) < 0.0002) { ang = 0; vel = 0; }
-    swing.setAttribute('transform', `rotate(${(ang * 180 / Math.PI).toFixed(3)} 200 0)`);
+  let lastScroll = scrollY, t0 = performance.now(), heroVisible = true;
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => { heroVisible = es[0].isIntersecting; }).observe(hero);
+
+  function tick(now) {
+    if (heroVisible) {
+      const ds = scrollY - lastScroll; lastScroll = scrollY;
+      if (ds) vel -= Math.max(-0.012, Math.min(0.012, ds * 0.0004));                         // a rolagem dá um tranco no fio
+      // parado há um tempo: balanço suave contínuo, como um prumo de verdade
+      const idle = !active || now - lastMove > 2500;
+      const goal = idle ? Math.sin((now - t0) / 1100) * 0.06 : target;
+      vel += (goal - ang) * K - vel * DAMP;
+      vel = Math.max(-0.08, Math.min(0.08, vel));
+      ang = Math.max(-0.5, Math.min(0.5, ang + vel));
+      swing.setAttribute('transform', `rotate(${(ang * 180 / Math.PI).toFixed(3)} 200 0)`);
+      if (heroImg) heroImg.style.translate = `${Math.max(-44, Math.min(44, ang * 60)).toFixed(2)}px 0`;
+    }
     requestAnimationFrame(tick);
   }
   if (plumb && !reduce) {
-    setTimeout(() => { vel = 0.045; }, 1500);   // primeiro balanço após a entrada
+    setTimeout(() => { vel = 0.05; }, 1400);   // primeiro balanço logo após a entrada
     requestAnimationFrame(tick);
   }
 

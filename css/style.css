@@ -110,16 +110,18 @@ a{color:inherit}
 .hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:1.6rem}
 
 .hero__stage{position:relative;height:min(78vh,760px);align-self:center}
-.hero__photo{margin:0;position:absolute;inset:6% 0 0 14%;overflow:hidden;background:var(--lilac)}
-.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:58% 50%;transform:scale(1.06);animation:settle 2.4s var(--ease) .2s forwards}
+.hero__photo{margin:0;position:absolute;inset:4% 0 0 14%;overflow:hidden;background:var(--lilac)}
+.hero__photo img{width:calc(100% + 100px);max-width:none;margin-left:-50px;height:100%;object-fit:cover;object-position:58% 50%;transform:scale(1.06);animation:settle 2.4s var(--ease) .2s forwards}
 .hero__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(36,21,42,.35))}
 @keyframes settle{to{transform:scale(1)}}
 
-.plumb{position:absolute;top:-7.5rem;left:14%;height:calc(100% + 7.5rem);width:auto;aspect-ratio:1/2;transform:translateX(-50%);overflow:visible;pointer-events:none;z-index:2}
+.plumb{position:absolute;top:0;left:14%;height:100%;width:auto;aspect-ratio:1/2;transform:translateX(-50%);overflow:visible;pointer-events:none;z-index:2}
 .plumb__cord{stroke:var(--plum);stroke-width:1.5}
 .plumb__bob path{fill:var(--saffron)}
 .plumb__bob circle{fill:var(--plum)}
 .plumb__ghost{stroke:var(--plum);stroke-width:1;stroke-dasharray:3 7;opacity:.25}
+.plumb__pin{stroke:var(--plum);stroke-width:3;stroke-linecap:round}
+.plumb__pivot{fill:var(--saffron);stroke:var(--plum);stroke-width:2}
 .hero__hint{position:absolute;left:14%;bottom:-2.2rem;margin:0 0 0 1rem;font-size:var(--fs-s);color:var(--mauve);font-style:italic;font-family:var(--serif)}
 
 /* entrada orquestrada do hero */
@@ -128,14 +130,14 @@ a{color:inherit}
 .hero__title .ln:nth-child(3){animation-delay:.22s}
 .hero__title .ln:nth-child(4){animation-delay:.3s}
 @keyframes rise{from{opacity:0;transform:translateY(.4em)}to{opacity:1;transform:none}}
-.plumb__swing{animation:drop 1.4s var(--ease) .3s both}
+.plumb__drop{animation:drop 1.4s var(--ease) .3s both}
 @keyframes drop{from{opacity:0;transform:translateY(-120px)}to{opacity:1;transform:none}}
 
 /* ---------- ticker ---------- */
-.ticker{background:var(--plum);color:var(--paper);overflow:hidden;padding:1.1rem 0}
-.ticker__track{display:flex;align-items:center;gap:2.2rem;width:max-content;animation:tick 38s linear infinite}
-.ticker span{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.4rem,2.4vw,2.1rem);white-space:nowrap}
-.ticker i{width:9px;height:9px;border-radius:50%;background:var(--saffron);flex:none}
+.ticker{background:var(--plum);color:var(--paper);overflow:hidden;padding:.55rem 0}
+.ticker__track{display:flex;align-items:center;gap:1.4rem;width:max-content;animation:tick 38s linear infinite}
+.ticker span{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1rem,1.25vw,1.2rem);white-space:nowrap}
+.ticker i{width:6px;height:6px;border-radius:50%;background:var(--saffron);flex:none}
 @keyframes tick{to{transform:translateX(-50%)}}
 
 /* ---------- construtor de frase ---------- */
@@ -407,7 +409,7 @@ a{color:inherit}
   .hero__stage{height:68vh;width:100%;order:2}
   .hero__photo{inset:5% 0 0 0}
   .hero__photo img{object-position:82% 50%}
-  .plumb{left:50%;top:-2.5rem;height:calc(100% + 2.5rem)}
+  .plumb{left:50%}
   .hero__hint{left:0;right:0;margin:0;text-align:center;bottom:-2.4rem}
 
   .sinto,.pelvic,.session,.marina{padding:4.5rem 1.25rem}
